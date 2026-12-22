@@ -172,7 +172,7 @@
     scale-multiplier = <1>;
     scale-divisor = <10>;
     track-remainders;
-    active-layers = <BIT(5)>;
+    active-layers = <BIT(4)>;
     temp-layer-keep-keycodes = <224 225 226 227 228 229 230 231>;
 };
 
@@ -183,4 +183,57 @@
     output-ohms = <470000>;
     full-ohms = <(1000000 + 470000)>;
     mv-to-pct-thresholds = <1100 1150 1200 1220 1240 1260 1280 1300 1320 1350 1400>;
+};
+
+/*
+ * CLine38 方式のボール役割用プロセッサー。
+ * mouse2: Mouse レイヤー (1) でのみ有効な低速カーソル (1/3、Studio 編集可)。
+ * mouse3: 予備の中立スロット (bit 30 で不活性、割り当ては Studio から)。
+ * wheel_keys: Number レイヤー (2) で縦=音量 / 右下=輝度 / 左下=拡大縮小。
+ */
+/ {
+    mouse2: mouse2 {
+        compatible = "zmk,input-processor-runtime";
+        processor-label = "mouse2";
+        type = <INPUT_EV_REL>;
+        x-codes = <INPUT_REL_X>;
+        y-codes = <INPUT_REL_Y>;
+        scale-multiplier = <1>;
+        scale-divisor = <3>;
+        rotation-degrees = <0>;
+        track-remainders;
+        active-layers = <2>;
+        temp-layer-transparent-behavior = <&trans>;
+        temp-layer-kp-behavior = <&kp>;
+        temp-layer-keep-keycodes = <224 225 226 227 228 229 230 231>;
+        #input-processor-cells = <0>;
+    };
+
+    mouse3: mouse3 {
+        compatible = "zmk,input-processor-runtime";
+        processor-label = "mouse3";
+        type = <INPUT_EV_REL>;
+        x-codes = <INPUT_REL_X>;
+        y-codes = <INPUT_REL_Y>;
+        scale-multiplier = <1>;
+        scale-divisor = <1>;
+        rotation-degrees = <0>;
+        track-remainders;
+        active-layers = <0x40000000>;
+        temp-layer-transparent-behavior = <&trans>;
+        temp-layer-kp-behavior = <&kp>;
+        temp-layer-keep-keycodes = <224 225 226 227 228 229 230 231>;
+        #input-processor-cells = <0>;
+    };
+
+    wheel_keys: wheel_keys {
+        compatible = "zmk,input-processor-wheel-keys";
+        #input-processor-cells = <0>;
+        wheel-up-binding = <&kp C_VOL_UP>;
+        wheel-down-binding = <&kp C_VOL_DN>;
+        hwheel-up-binding = <&kp C_BRI_UP>;
+        hwheel-down-binding = <&kp C_BRI_DN>;
+        zoom-in-binding = <&kp LC(KP_PLUS)>;
+        zoom-out-binding = <&kp LC(MINUS)>;
+    };
 };
