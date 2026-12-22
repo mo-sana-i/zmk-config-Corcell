@@ -33,7 +33,7 @@
         compatible = "zmk,input-processor-temp-layer";
         #input-processor-cells = <2>;
         require-prior-idle-ms = <200>;
-        excluded-positions = <19 20 21>;
+        excluded-positions = <19 20>;
     };
 };
 
@@ -41,15 +41,24 @@
     status = "okay";
     device = <&corcell_right_slot1_paw3222>;
     input-processors =
-        <&corcell_right_slot1_auto_mouse_layer 4 700>,
-        <&mouse_runtime_input_processor>;
+        <&corcell_right_slot1_auto_mouse_layer 1 700>,
+        <&mouse_runtime_input_processor>,
+        <&mouse2>,
+        <&mouse3>;
 
     scroll_layer {
-        layers = <5>;
+        layers = <4>;
         input-processors =
             <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
             <&corcell_right_slot1_vertical_scroll_mapper>,
             <&scroll_runtime_input_processor>;
+    };
+
+    wheel_keys_layer {
+        layers = <2>;
+        input-processors =
+            <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
+            <&wheel_keys>;
     };
 };
 
@@ -67,16 +76,25 @@
      * here cancels the x-invert/y-invert baked into the runtime processor.
      */
     input-processors =
-        <&corcell_right_slot1_auto_mouse_layer 4 700>,
+        <&corcell_right_slot1_auto_mouse_layer 1 700>,
         <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
-        <&mouse_runtime_input_processor>;
+        <&mouse_runtime_input_processor>,
+        <&mouse2>,
+        <&mouse3>;
 
     scroll_layer {
-        layers = <5>;
+        layers = <4>;
         input-processors =
             <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
             <&corcell_right_slot1_vertical_scroll_mapper>,
             <&scroll_runtime_input_processor>;
+    };
+
+    wheel_keys_layer {
+        layers = <2>;
+        input-processors =
+            <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
+            <&wheel_keys>;
     };
 };
 
