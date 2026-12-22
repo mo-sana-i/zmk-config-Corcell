@@ -5,6 +5,14 @@ config ZMK_INPUT_PROCESSOR_VERTICAL_SCROLL
     default y
     depends on DT_HAS_ZMK_INPUT_PROCESSOR_VERTICAL_SCROLL_ENABLED
 
+config ZMK_INPUT_PROCESSOR_WHEEL_KEYS
+    bool "Roll-to-key-tap input processor"
+    default y
+    depends on DT_HAS_ZMK_INPUT_PROCESSOR_WHEEL_KEYS_ENABLED
+    help
+      Converts trackball rolls into key taps along three axes
+      (volume / brightness / zoom). Ported from CLine38.
+
 endif
 
 DT_COMPAT_CORCELL_BATTERY_VOLTAGE_DIVIDER := corcell,battery-voltage-divider
