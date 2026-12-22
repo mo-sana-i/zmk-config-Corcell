@@ -166,7 +166,7 @@ layers:
   - '@'
   - '#'
   - $
-  - '&emoji'
+  - {t: ▽, type: trans}
   - F5
   - '['
   - ']'
