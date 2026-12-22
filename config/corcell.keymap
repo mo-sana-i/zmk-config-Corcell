@@ -13,27 +13,8 @@
    LisM の E列 (pos43-48) は CLine38 移植と同様に省略。
    エンコーダーは基板上 EC11 のため sensor-bindings は音量のまま残した (仮決め)。 */
 
-&mt {
-    tapping-term-ms = <300>;
-    flavor = "balanced";
-};
-
-&lt {
-    quick-tap-ms = <300>;
-};
 
 / {
-    macros {
-        emoji: emoji_macro {
-            compatible = "zmk,behavior-macro";
-            label = "EMOJI";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press &kp CAPSLOCK>,
-                <&macro_tap &kp E>,
-                <&macro_release &kp CAPSLOCK>;
-        };
-    };
 
     keymap {
         compatible = "zmk,keymap";
@@ -76,7 +57,7 @@
             display-name = "Mark Layer";
             bindings = <
                 &kp LS(LG(N4))  &kp F4  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &none  &none  &none  &kp TILDE  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR
-                &emoji  &kp F5  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &none  &none  &none  &kp GRAVE  &kp UNDER  &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &kp BACKSLASH
+                &trans  &kp F5  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &none  &none  &none  &kp GRAVE  &kp UNDER  &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &kp BACKSLASH
                 &kp KP_NUMLOCK  &kp F11  &kp LEFT_BRACE  &kp RIGHT_BRACE  &none  &none  &none  &none  &none  &kp PIPE  &kp PERCENT  &kp CARET  &kp AMPERSAND  &kp ASTERISK
                 &trans  &trans  &kp NUMBER_0  &trans  &kp SPACE  &trans  &trans  &kp ENTER  &trans  &none  &none  &kp F12
             >;
