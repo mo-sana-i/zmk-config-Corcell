@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: corcell}
 layers:
-  Default Layer:
+  default:
   - {t: '`', h: Q}
   - W
   - E
@@ -43,15 +43,15 @@ layers:
   - LGUI
   - LALT
   - '&msc SCRL_UP'
-  - {t: SPACE, h: Mouse Layer}
-  - {t: LANG1, h: Number Layer}
+  - {t: SPACE, h: '1'}
+  - {t: LANG1, h: '2'}
   - BACKSPACE
-  - {t: SPACE, h: Mouse Layer}
+  - {t: SPACE, h: '1'}
   - '&msc SCRL_UP'
   - {t: ▽, type: trans}
   - {t: Ctl+Alt+S, h: RSHIFT}
-  - {t: LSHIFT, h: Device Layer}
-  Mouse Layer:
+  - {t: LSHIFT, h: '4'}
+  '1':
   - Sft+1
   - Sft+2
   - Sft+F3
@@ -102,7 +102,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Number Layer:
+  '2':
   - {t: ▽, type: trans}
   - '7'
   - '8'
@@ -153,7 +153,7 @@ layers:
   - {t: ▽, type: trans}
   - Ctl+TAB
   - F12
-  Mark Layer:
+  '3':
   - Sft+Gui+4
   - F4
   - (
@@ -204,7 +204,7 @@ layers:
   - ''
   - ''
   - F12
-  Device Layer:
+  '4':
   - ''
   - ''
   - ''
@@ -255,3 +255,54 @@ layers:
   - ''
   - '&studio_unlock'
   - {t: '&bootloader', type: held}
+  '5':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
