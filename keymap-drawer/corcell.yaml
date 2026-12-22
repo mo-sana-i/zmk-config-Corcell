@@ -52,52 +52,52 @@ layers:
   - {t: Ctl+Alt+S, h: RSHIFT}
   - {t: LSHIFT, h: '4'}
   '1':
-  - {t: ▽, type: trans}
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '"'
-  - ;
-  - /
+  - Sft+1
+  - Sft+2
+  - Sft+F3
+  - Sft+4
+  - Sft+5
+  - ''
+  - ''
+  - INT3
+  - Gui+LEFT
+  - UP
+  - Sft+-
   - '-'
-  - KP PLUS
-  - '='
-  - '"'
-  - ''''
+  - Sft+6
+  - Sft+7
+  - Sft+8
+  - Sft+9
+  - '0'
+  - ''
+  - ''
+  - Gui+UP
+  - '&mkp MB1'
+  - '&mkp MB2'
+  - ']'
+  - {t: \, h: ENTER}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - Gui+DOWN
+  - LEFT
+  - DOWN
+  - RIGHT
+  - '['
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: Ctl+Alt+DELETE, type: held}
+  - LANG2
+  - INT2
+  - Ctl+Alt+DELETE
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
