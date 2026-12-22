@@ -61,10 +61,10 @@
 
         layer_1 {
             bindings = <
-&trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp NUMBER_7  &kp N8  &kp NUMBER_9  &kp NUMBER_0  &trans
-&trans  &trans  &kp DOUBLE_QUOTES  &kp SEMICOLON  &kp SLASH  &kp MINUS  &kp KP_PLUS  &kp EQUAL  &kp DOUBLE_QUOTES  &kp SQT  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(F3)  &kp LS(NUMBER_4)  &kp LS(NUMBER_5)  &none  &none  &kp INT3  &kp RG(LEFT)  &kp UP  &kp RS(MINUS)  &kp MINUS
+                &kp LS(NUMBER_6)  &kp LS(NUMBER_7)  &kp LS(NUMBER_8)  &kp LS(NUMBER_9)  &kp NUMBER_0  &none  &none  &kp LG(UP)  &mkp MB1  &mkp MB2  &kp RIGHT_BRACKET  &mt ENTER BACKSLASH
+                &trans  &trans  &trans  &trans  &trans  &none  &none  &none  &none  &kp LG(DOWN)  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LEFT_BRACKET
+                &trans  &trans  &trans  &trans  &kp LC(LA(DELETE))  &kp LANG2  &kp INT2  &kp LC(LA(DELETE))  &trans  &trans  &trans  &trans
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
