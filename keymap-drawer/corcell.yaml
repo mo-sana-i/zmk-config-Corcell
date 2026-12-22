@@ -52,107 +52,107 @@ layers:
   - {t: Ctl+Alt+S, h: RSHIFT}
   - {t: LSHIFT, h: '4'}
   '1':
-  - Sft+1
-  - Sft+2
-  - Sft+F3
-  - Sft+4
-  - Sft+5
-  - ''
-  - ''
-  - INT3
-  - Gui+LEFT
-  - UP
-  - Sft+-
-  - '-'
-  - Sft+6
-  - Sft+7
-  - Sft+8
-  - Sft+9
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
   - '0'
-  - ''
-  - ''
-  - Gui+UP
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - ']'
-  - {t: \, h: ENTER}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '"'
+  - ;
+  - /
+  - '-'
+  - KP PLUS
+  - '='
+  - '"'
+  - ''''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ''
-  - ''
-  - ''
-  - ''
-  - Gui+DOWN
-  - LEFT
-  - DOWN
-  - RIGHT
-  - '['
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: Ctl+Alt+DELETE, type: held}
-  - LANG2
-  - INT2
-  - Ctl+Alt+DELETE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '2':
   - {t: ▽, type: trans}
-  - '7'
-  - '8'
-  - '9'
-  - '='
-  - ''
-  - ''
-  - '7'
-  - '8'
-  - '9'
-  - KP EQUAL
-  - KP MINUS
-  - '*'
-  - {t: '4', h: LALT}
-  - {t: '5', h: LSHIFT}
-  - {t: '6', h: LGUI}
-  - {t: '-', h: LCTRL}
-  - ''
-  - ''
-  - '4'
-  - '5'
-  - '6'
-  - KP PLUS
-  - ENTER
-  - /
-  - '1'
-  - '2'
-  - '3'
-  - +
-  - ''
-  - ''
-  - ''
-  - ''
-  - '1'
-  - '2'
-  - '3'
-  - KP ASTERISK
-  - RALT
   - {t: ▽, type: trans}
-  - .
-  - '0'
-  - UP
-  - LANG2
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - KP DOT
-  - '0'
-  - UP
   - {t: ▽, type: trans}
-  - Ctl+TAB
-  - F12
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   '3':
   - '&studio_unlock'
   - {t: ▽, type: trans}
