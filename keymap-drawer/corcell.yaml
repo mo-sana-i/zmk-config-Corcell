@@ -127,32 +127,32 @@ layers:
   - '6'
   - KP PLUS
   - ENTER
-  - /
-  - '1'
-  - '2'
-  - '3'
-  - +
-  - ''
-  - ''
-  - ''
-  - ''
-  - '1'
-  - '2'
-  - '3'
-  - KP ASTERISK
-  - RALT
   - {t: ▽, type: trans}
-  - .
-  - '0'
-  - UP
-  - LANG2
   - {t: ▽, type: trans}
-  - KP DOT
-  - '0'
-  - UP
   - {t: ▽, type: trans}
-  - Ctl+TAB
-  - F12
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   '3':
   - '&studio_unlock'
   - {t: ▽, type: trans}
